@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "807804240404",
+    "project_id": "hamsterworlds-ebf5d",
+    "storage_bucket": "hamsterworlds-ebf5d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:807804240404:android:79a23f00b6fc2375121d01",
+        "android_client_info": {
+          "package_name": "com.hhaamsstterwwoorlds"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCX7iuB4kopG3MbHZUmrC9NBTQkZ5CKN5E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

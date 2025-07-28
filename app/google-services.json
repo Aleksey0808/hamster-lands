@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "205073627546",
+    "project_id": "humsterlands",
+    "storage_bucket": "humsterlands.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:205073627546:android:73e8211b437d581bc1e223",
+        "android_client_info": {
+          "package_name": "com.haammsteerrllaanndss"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCcfmuPV0pI8kV4oDavMsOxsgRiM8Lv2I0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
